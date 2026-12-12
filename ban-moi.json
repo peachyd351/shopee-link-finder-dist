@@ -1,6 +1,6 @@
 {
-  "version": "1.0.5",
-  "notes": "Chạy ẩn, không cửa sổ đen; đóng cửa sổ web là tự tắt",
+  "version": "1.0.6",
+  "notes": "Sửa lỗi bấm Lưu không phản hồi khi chuyển tab; key dán một lần là nhớ",
   "date": "2026-12-12",
   "files": [
     {
@@ -37,11 +37,11 @@
     },
     {
       "path": "HUONG DAN.txt",
-      "sha256": "866d7c77533252edc25b5860f963a67f2945f71b40ecb5ab075f2da004052b1b"
+      "sha256": "304ed449be69e7ba59a1b4bf9b4201a765a858ce4da165f7b78297522a15a756"
     },
     {
       "path": "index.html",
-      "sha256": "53a5e62d0900e29ff682b80ef7ec7877f3ba9d59e6861ee2cb00a47a158fd090"
+      "sha256": "77eec3fb087dc578afecc7ff5561bdddb76f3ea9e1fa31637c585fe473b6d7d6"
     },
     {
       "path": "MO WEB.bat",
@@ -49,7 +49,7 @@
     },
     {
       "path": "phien-ban.txt",
-      "sha256": "103ebd907c90b2d757fa619a23aef36ab3a20e23f0e5aefb5e1367e08151ebf6"
+      "sha256": "3dd81e3d2bbe930a0c98531afa6c35bd862ee8a08458ec0d7d1b51138d7b3a3c"
     },
     {
       "path": "server.py",
@@ -65,11 +65,11 @@
     },
     {
       "path": "_slf_server.cp311-win_amd64.pyd",
-      "sha256": "f5d3941b208690a250aa9651a1a8a73225e01f184fe1f0ea21030ce05405b4cf"
+      "sha256": "ca77fe7e08aa15e46299b7566576ebe52a908a86980a34ec15616af75bfebe6e"
     },
     {
       "path": "_slf_thu_thap.cp311-win_amd64.pyd",
-      "sha256": "0a3d22506e94ca9ce089c7fd074f6e0e79682049ce7c3774c96fe76977f29473"
+      "sha256": "7eb91563860f9ff06a979bb28367d30a3c360669f5a087a55a69ad20e96d26e3"
     },
     {
       "path": "nguon/anh.py",
@@ -97,27 +97,27 @@
     },
     {
       "path": "nguon/_slf_anh.cp311-win_amd64.pyd",
-      "sha256": "9b566172def01ce0b3b138b0bf82ed2a8fe804301edc5571ff126a990680bf81"
+      "sha256": "cb468fc84cd90db7b6d18bfee5bd40ddd0876878809a05302b4b9a23a1426280"
     },
     {
       "path": "nguon/_slf_chrome.cp311-win_amd64.pyd",
-      "sha256": "2b5818830a16697a74d84a3fd30e47ba5a4092a9c787634307ac7986196d698b"
+      "sha256": "9859e0540a6ac07a4e6220eb36e1b63ffe9517141b4325362f3564decccdb80d"
     },
     {
       "path": "nguon/_slf_facebook.cp311-win_amd64.pyd",
-      "sha256": "7f993fbfba9648e7e8c0c944a8aad3dc98509157a83d775994672f0964aeb108"
+      "sha256": "2bea47b17dc31229233b8b21b5d7724d92be823ad7791736802ed286208fc322"
     },
     {
       "path": "nguon/_slf_shopee.cp311-win_amd64.pyd",
-      "sha256": "610f2044be81c7d75c6d270d004844f929777fdae40a544c32a8cdd2afab91f7"
+      "sha256": "815d9136620b2458d506dca7575f2e57f8880855befd4d0bdc383aa344140796"
     },
     {
       "path": "nguon/_slf_tiktok.cp311-win_amd64.pyd",
-      "sha256": "f53a2cffe06148878e0e10749c9f3b5a2114e842d3b5dd17c2d2dbcbe7bb63a0"
+      "sha256": "0f425f593663dd03d85d3c954fd4c415e9c2cfa912ca276f2098c374837f6ed7"
     },
     {
       "path": "nguon/_slf_video.cp311-win_amd64.pyd",
-      "sha256": "44c4e05e6f29ee9c854bf8f7b7f8d21b2a1ec8a805c4ece19f98079951d65383"
+      "sha256": "d3db8f4ede47baa2143925e27d667ace41ae15c4d4dd92684c3499f108381173"
     },
     {
       "path": "nguon/__init__.py",

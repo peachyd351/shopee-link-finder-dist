@@ -334,6 +334,8 @@ trangThai(); setInterval(trangThai, 8000);
 // Nhịp giữ tool sống: đóng cửa sổ web này là ngừng gửi nhịp -> vài giây sau server tự tắt (không cần nút tắt).
 const nhip = () => fetch('/api/song').catch(() => {});
 nhip(); setInterval(nhip, 2000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { nhip(); trangThai(); } });   // quay lại tab: báo sống ngay
+addEventListener('pagehide', (e) => { if (!e.persisted) navigator.sendBeacon('/api/dong'); });   // đóng tab/cửa sổ -> tool tự tắt
 
 // ---------- cập nhật ----------
 async function kiemBanMoi() {
@@ -644,12 +646,22 @@ $('nutSuaKey').onclick = () => khoaKey(!$('oKey').disabled);
 $('nutKey').onclick = async () => { const r = await trangThai(); coKeyMacDinh = !!(r && r.coKey); khoaKey(coKeyMacDinh); $('oCookie').value = ''; $('hop').showModal(); };
 $('nutDong').onclick = () => $('hop').close();
 async function luuCd(body) {
-  const r = await fetch('/api/cai-dat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-  const d = await r.json();
+  let r, d;
+  try {
+    r = await fetch('/api/cai-dat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    d = await r.json();
+  } catch { return alert('Không kết nối được tool (tool đã tắt). Mở lại "Shopee Link Finder" trên màn hình nền rồi lưu lại.'); }
   if (!r.ok) return alert(d.loi);
-  $('hop').close(); toast('Đã lưu'); trangThai();
+  $('hop').close();
+  const thieu = [!d.coKey && 'key viet69', !d.soCookie && 'cookie Shopee'].filter(Boolean);
+  toast(thieu.length ? 'Đã lưu — còn thiếu ' + thieu.join(' và ') : 'Đã lưu key và cookie');
+  trangThai();
 }
-$('nutLuu').onclick = () => luuCd({ key: $('oKey').disabled ? '' : $('oKey').value, cookies: $('oCookie').value });
+$('nutLuu').onclick = () => {
+  const key = $('oKey').disabled ? '' : $('oKey').value.trim(), cookies = $('oCookie').value.trim();
+  if (!key && !cookies) return alert('Chưa dán key hay cookie nào.');
+  luuCd({ key, cookies });
+};
 
 // ================= Ảnh cào (Facebook / TikTok / Shopee) =================
 let cao = { nguon: [], anh: [] }, henCao = null, soHienCao = 60;

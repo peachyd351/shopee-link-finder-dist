@@ -8,7 +8,7 @@ CÀI ĐẶT (một lần, cần mạng, khoảng 2–5 phút, máy yếu chạy 
 - Đứt mạng giữa chừng: bấm lại bộ cài, phần đã xong sẽ bỏ qua. Key, cookie, ảnh đã cào giữ nguyên.
 
 DÙNG
-1. Bấm đúp "Shopee Link Finder" trên Desktop. Một cửa sổ đen thu nhỏ dưới thanh tác vụ — đóng nó là tắt tool.
+1. Bấm đúp "Shopee Link Finder" trên Desktop. Tool chạy ẩn, không có cửa sổ đen; đóng cửa sổ web là tool tự tắt sau vài giây.
    Trình duyệt tự mở http://localhost:4965
 2. Key viet69 tự lấy từ app MXH trên máy, không cần nhập. Cookie Shopee VN cũng lấy từ MXH lần đầu.
    Thấy dòng đỏ "Cookie Shopee đã hỏng" thì bấm "Cài đặt", dán cookie mới (mỗi dòng một cookie), Lưu.
