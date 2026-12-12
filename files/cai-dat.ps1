@@ -103,9 +103,10 @@ try {
     foreach ($thu in @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('Programs'))) {
         $tam = Join-Path $thu 'ShopeeLinkFinder-tam.lnk'   # WScript.Shell lưu tên lạ hay lỗi: lưu tạm rồi đổi tên
         $lnk = $ws.CreateShortcut($tam)
-        $lnk.TargetPath = Join-Path $dich 'MO WEB.bat'
+        $lnk.TargetPath = 'wscript.exe'
+        $lnk.Arguments = '"' + (Join-Path $dich 'chay.vbs') + '"'   # chạy ẩn, không cửa sổ đen
         $lnk.WorkingDirectory = $dich
-        $lnk.WindowStyle = 7   # cửa sổ server thu nhỏ
+        $lnk.WindowStyle = 1
         $lnk.IconLocation = "$env:SystemRoot\System32\imageres.dll,72"
         $lnk.Save()
         Move-Item -Force -LiteralPath $tam -Destination (Join-Path $thu "$TEN.lnk")

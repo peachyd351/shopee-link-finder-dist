@@ -331,6 +331,10 @@ async function trangThai() {
 }
 trangThai(); setInterval(trangThai, 8000);
 
+// Nhịp giữ tool sống: đóng cửa sổ web này là ngừng gửi nhịp -> vài giây sau server tự tắt (không cần nút tắt).
+const nhip = () => fetch('/api/song').catch(() => {});
+nhip(); setInterval(nhip, 2000);
+
 // ---------- cập nhật ----------
 async function kiemBanMoi() {
   try {

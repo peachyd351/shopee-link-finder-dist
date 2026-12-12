@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "notes": "Giấu mã nguồn + địa chỉ API (biên dịch .pyd, bỏ docstring)",
+  "version": "1.0.5",
+  "notes": "Chạy ẩn, không cửa sổ đen; đóng cửa sổ web là tự tắt",
   "date": "2026-12-12",
   "files": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "path": "cai-dat.ps1",
-      "sha256": "61694da4ffa06f5c87646b87049eccb4d6bbd9f7356cc4a6f3004379a2af175d"
+      "sha256": "b965c14f0828986fb48e9198ceaeb92467436e94241ceb2dfda093528fb4c46d"
     },
     {
       "path": "CAP NHAT.bat",
@@ -21,7 +21,11 @@
     },
     {
       "path": "chay.ps1",
-      "sha256": "54a4e563afa591b5c6edfcf22b3635b4b972b23445a93abd6f6fea26907ddfe2"
+      "sha256": "37f746d517d1ae99d7a78737c2b41e89a02948d4e4a9cfe4871428bdf0f9f970"
+    },
+    {
+      "path": "chay.vbs",
+      "sha256": "2ed62aed385ed7050357f52ccdd28b64f78b9a68aa05dbc5ac290770fb6ee68c"
     },
     {
       "path": "GO CAI DAT.bat",
@@ -37,7 +41,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "4c292a9ff8bd016cf7ba3f70ec2c884aaf9bf67385e3b7c2041d94f0e97a5345"
+      "sha256": "53a5e62d0900e29ff682b80ef7ec7877f3ba9d59e6861ee2cb00a47a158fd090"
     },
     {
       "path": "MO WEB.bat",
@@ -45,7 +49,7 @@
     },
     {
       "path": "phien-ban.txt",
-      "sha256": "eb8d72a2c4783965876f89d494d6ecdd3502c814e0229d50cea66eb65169856d"
+      "sha256": "103ebd907c90b2d757fa619a23aef36ab3a20e23f0e5aefb5e1367e08151ebf6"
     },
     {
       "path": "server.py",
@@ -61,11 +65,11 @@
     },
     {
       "path": "_slf_server.cp311-win_amd64.pyd",
-      "sha256": "cf487e5d397a98a4e0a033cadcd6070fcbce6a1369fdf3fdecf0cb1e176b8aa0"
+      "sha256": "f5d3941b208690a250aa9651a1a8a73225e01f184fe1f0ea21030ce05405b4cf"
     },
     {
       "path": "_slf_thu_thap.cp311-win_amd64.pyd",
-      "sha256": "90eaab607e51e60a6ca624f88fb25c62d0fa6b804afd68d13f80f89fd2b139a8"
+      "sha256": "0a3d22506e94ca9ce089c7fd074f6e0e79682049ce7c3774c96fe76977f29473"
     },
     {
       "path": "nguon/anh.py",
@@ -93,27 +97,27 @@
     },
     {
       "path": "nguon/_slf_anh.cp311-win_amd64.pyd",
-      "sha256": "c64e1812c588a33cc22589652eb112bc6707e179d321c227504c93cd00099c62"
+      "sha256": "9b566172def01ce0b3b138b0bf82ed2a8fe804301edc5571ff126a990680bf81"
     },
     {
       "path": "nguon/_slf_chrome.cp311-win_amd64.pyd",
-      "sha256": "39fe70f94b376b9c39a7519c8912f0dcf9a9733b294e907bf49946df85b80599"
+      "sha256": "2b5818830a16697a74d84a3fd30e47ba5a4092a9c787634307ac7986196d698b"
     },
     {
       "path": "nguon/_slf_facebook.cp311-win_amd64.pyd",
-      "sha256": "07f28097f3dc75a93a62693b73df16f2190b1bd988cbd95f86c4bc585ee77747"
+      "sha256": "7f993fbfba9648e7e8c0c944a8aad3dc98509157a83d775994672f0964aeb108"
     },
     {
       "path": "nguon/_slf_shopee.cp311-win_amd64.pyd",
-      "sha256": "3aa16092dd3b588ba68604fdeeb0196169435995fa7041b7284878f999bdfdd9"
+      "sha256": "610f2044be81c7d75c6d270d004844f929777fdae40a544c32a8cdd2afab91f7"
     },
     {
       "path": "nguon/_slf_tiktok.cp311-win_amd64.pyd",
-      "sha256": "c211e2cd1d5e831d3cf726f7b20d54888158bda3c3117efe6ece45d70c149667"
+      "sha256": "f53a2cffe06148878e0e10749c9f3b5a2114e842d3b5dd17c2d2dbcbe7bb63a0"
     },
     {
       "path": "nguon/_slf_video.cp311-win_amd64.pyd",
-      "sha256": "f88bfdb502b33b1cb89fc5234cc65f804a4c2c108555ac47744ae85e196ba175"
+      "sha256": "44c4e05e6f29ee9c854bf8f7b7f8d21b2a1ec8a805c4ece19f98079951d65383"
     },
     {
       "path": "nguon/__init__.py",
