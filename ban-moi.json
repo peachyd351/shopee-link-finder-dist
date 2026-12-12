@@ -1,0 +1,123 @@
+{
+  "version": "1.0.4",
+  "notes": "Giấu mã nguồn + địa chỉ API (biên dịch .pyd, bỏ docstring)",
+  "date": "2026-12-12",
+  "files": [
+    {
+      "path": "CAI DAT.bat",
+      "sha256": "d9279646a116c4a871a25f63168edaec9395db854683f1f9e4f7c5c8b158a471"
+    },
+    {
+      "path": "cai-dat.ps1",
+      "sha256": "61694da4ffa06f5c87646b87049eccb4d6bbd9f7356cc4a6f3004379a2af175d"
+    },
+    {
+      "path": "CAP NHAT.bat",
+      "sha256": "69993a928907d109ee11a9566206d66feffcc68253b50d922e197f099468187a"
+    },
+    {
+      "path": "cap-nhat.ps1",
+      "sha256": "6d3e029ebe6919de41a9a13cb1cab505d9868c7113dd4a72dd57fa762db00453"
+    },
+    {
+      "path": "chay.ps1",
+      "sha256": "54a4e563afa591b5c6edfcf22b3635b4b972b23445a93abd6f6fea26907ddfe2"
+    },
+    {
+      "path": "GO CAI DAT.bat",
+      "sha256": "df9569ed28c1976f168c78d6a9c6841a0589678c18c6935db15b3714ee9f911f"
+    },
+    {
+      "path": "go-cai-dat.ps1",
+      "sha256": "48329d1da63da0eb5f61b2f2d9e8bb814453d136e4146e87aefba60750a5aac7"
+    },
+    {
+      "path": "HUONG DAN.txt",
+      "sha256": "866d7c77533252edc25b5860f963a67f2945f71b40ecb5ab075f2da004052b1b"
+    },
+    {
+      "path": "index.html",
+      "sha256": "4c292a9ff8bd016cf7ba3f70ec2c884aaf9bf67385e3b7c2041d94f0e97a5345"
+    },
+    {
+      "path": "MO WEB.bat",
+      "sha256": "9fd84e57a2220bc40e65ac04f6b6fa9c49a14425f49dcddfd6b60819ae871be8"
+    },
+    {
+      "path": "phien-ban.txt",
+      "sha256": "eb8d72a2c4783965876f89d494d6ecdd3502c814e0229d50cea66eb65169856d"
+    },
+    {
+      "path": "server.py",
+      "sha256": "5e6e09915b861b08e7898daaee612ca7cb9b4de5d5ebed64cc124eefc8c41468"
+    },
+    {
+      "path": "thu-vien.txt",
+      "sha256": "1bde52b82ad2415e845b2e827c9bf7e0b5f88d385dea6ed09bf562f4747908cd"
+    },
+    {
+      "path": "thu_thap.py",
+      "sha256": "cacc11eb137eb5d6312c18cc41ff101b3f295803a5faad4af2cd25a040c9322a"
+    },
+    {
+      "path": "_slf_server.cp311-win_amd64.pyd",
+      "sha256": "cf487e5d397a98a4e0a033cadcd6070fcbce6a1369fdf3fdecf0cb1e176b8aa0"
+    },
+    {
+      "path": "_slf_thu_thap.cp311-win_amd64.pyd",
+      "sha256": "90eaab607e51e60a6ca624f88fb25c62d0fa6b804afd68d13f80f89fd2b139a8"
+    },
+    {
+      "path": "nguon/anh.py",
+      "sha256": "f726908d6ad7af267c3c0b427ebdb043679e4f587f64d23279b0add6dbc639fe"
+    },
+    {
+      "path": "nguon/chrome.py",
+      "sha256": "81954657e29deae3674f3aadffea299284e391edb41ef9360df125bc718abda4"
+    },
+    {
+      "path": "nguon/facebook.py",
+      "sha256": "7219890892589092598466f04f307a67e9724ab36c644f3dd429c282e3570b9a"
+    },
+    {
+      "path": "nguon/shopee.py",
+      "sha256": "42bf19313fcc007e158684e1fc9c6f20b25ec8cb0ed5ae99cf272ebb47a3f63f"
+    },
+    {
+      "path": "nguon/tiktok.py",
+      "sha256": "42fc70ab9554453da52fc188de9dc0133a1a1108ee15a17b478bb88334f2d057"
+    },
+    {
+      "path": "nguon/video.py",
+      "sha256": "37e9a742931cb187526984498b69d8942a846c1ec3291561c4c81f988af94175"
+    },
+    {
+      "path": "nguon/_slf_anh.cp311-win_amd64.pyd",
+      "sha256": "c64e1812c588a33cc22589652eb112bc6707e179d321c227504c93cd00099c62"
+    },
+    {
+      "path": "nguon/_slf_chrome.cp311-win_amd64.pyd",
+      "sha256": "39fe70f94b376b9c39a7519c8912f0dcf9a9733b294e907bf49946df85b80599"
+    },
+    {
+      "path": "nguon/_slf_facebook.cp311-win_amd64.pyd",
+      "sha256": "07f28097f3dc75a93a62693b73df16f2190b1bd988cbd95f86c4bc585ee77747"
+    },
+    {
+      "path": "nguon/_slf_shopee.cp311-win_amd64.pyd",
+      "sha256": "3aa16092dd3b588ba68604fdeeb0196169435995fa7041b7284878f999bdfdd9"
+    },
+    {
+      "path": "nguon/_slf_tiktok.cp311-win_amd64.pyd",
+      "sha256": "c211e2cd1d5e831d3cf726f7b20d54888158bda3c3117efe6ece45d70c149667"
+    },
+    {
+      "path": "nguon/_slf_video.cp311-win_amd64.pyd",
+      "sha256": "f88bfdb502b33b1cb89fc5234cc65f804a4c2c108555ac47744ae85e196ba175"
+    },
+    {
+      "path": "nguon/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

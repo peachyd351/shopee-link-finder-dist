@@ -1,0 +1,6 @@
+numpy
+pillow
+playwright
+httpx
+opencv-python-headless
+yt-dlp
