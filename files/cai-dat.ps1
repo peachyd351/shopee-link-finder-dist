@@ -100,6 +100,7 @@ try {
     # ---- 3. lối tắt, gỡ cài đặt, lịch 5h ----
     Buoc 'Tạo lối tắt Desktop + Start Menu'
     $ws = New-Object -ComObject WScript.Shell
+    $icon = $(if (Test-Path (Join-Path $dich 'icon.ico')) { (Join-Path $dich 'icon.ico') + ',0' } else { "$env:SystemRoot\System32\imageres.dll,72" })   # logo riêng (1.0.7); thiếu thì icon Windows
     foreach ($thu in @([Environment]::GetFolderPath('Desktop'), [Environment]::GetFolderPath('Programs'))) {
         $tam = Join-Path $thu 'ShopeeLinkFinder-tam.lnk'   # WScript.Shell lưu tên lạ hay lỗi: lưu tạm rồi đổi tên
         $lnk = $ws.CreateShortcut($tam)
@@ -107,7 +108,7 @@ try {
         $lnk.Arguments = '"' + (Join-Path $dich 'chay.vbs') + '"'   # chạy ẩn, không cửa sổ đen
         $lnk.WorkingDirectory = $dich
         $lnk.WindowStyle = 1
-        $lnk.IconLocation = "$env:SystemRoot\System32\imageres.dll,72"
+        $lnk.IconLocation = $icon
         $lnk.Save()
         Move-Item -Force -LiteralPath $tam -Destination (Join-Path $thu "$TEN.lnk")
     }
@@ -115,7 +116,7 @@ try {
     New-Item -Force $k | Out-Null
     $go = "powershell.exe -NoProfile -ExecutionPolicy Bypass -File `"$(Join-Path $dich 'go-cai-dat.ps1')`""
     @{ DisplayName = $TEN; DisplayVersion = $ban; Publisher = 'PeachyD'; InstallLocation = $dich; UninstallString = $go;
-       DisplayIcon = "$env:SystemRoot\System32\imageres.dll,72" }.GetEnumerator() |
+       DisplayIcon = $icon }.GetEnumerator() |
         ForEach-Object { New-ItemProperty $k -Name $_.Key -Value $_.Value -Force | Out-Null }
     New-ItemProperty $k -Name NoModify -Value 1 -PropertyType DWord -Force | Out-Null
     New-ItemProperty $k -Name NoRepair -Value 1 -PropertyType DWord -Force | Out-Null

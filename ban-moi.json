@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "notes": "Sửa lỗi bấm Lưu không phản hồi khi chuyển tab; key dán một lần là nhớ",
-  "date": "2026-12-12",
+  "version": "1.0.7",
+  "notes": "Logo mới cho biểu tượng Desktop",
+  "date": "2026-12-24",
   "files": [
     {
       "path": "CAI DAT.bat",
@@ -9,7 +9,7 @@
     },
     {
       "path": "cai-dat.ps1",
-      "sha256": "b965c14f0828986fb48e9198ceaeb92467436e94241ceb2dfda093528fb4c46d"
+      "sha256": "1e61db4f89724e2e8ba18f4a42e6769860da6429e002ac3360ac3cdc105d2e38"
     },
     {
       "path": "CAP NHAT.bat",
@@ -40,8 +40,16 @@
       "sha256": "304ed449be69e7ba59a1b4bf9b4201a765a858ce4da165f7b78297522a15a756"
     },
     {
+      "path": "icon.ico",
+      "sha256": "9c624a0f959bf4fca2f0fd4225de854caf6d213ca2378c709202819b8b4c2b10"
+    },
+    {
       "path": "index.html",
       "sha256": "77eec3fb087dc578afecc7ff5561bdddb76f3ea9e1fa31637c585fe473b6d7d6"
+    },
+    {
+      "path": "lo-tat.ps1",
+      "sha256": "73f67969436838942a42f66ba7a46e1696fbba0a765fa6895b3810a9205bea50"
     },
     {
       "path": "MO WEB.bat",
@@ -49,7 +57,7 @@
     },
     {
       "path": "phien-ban.txt",
-      "sha256": "3dd81e3d2bbe930a0c98531afa6c35bd862ee8a08458ec0d7d1b51138d7b3a3c"
+      "sha256": "e447e3cbb32090cef7308408954892b2e1aab1db7c4ade17ecc4536efb5a0b65"
     },
     {
       "path": "server.py",
@@ -65,11 +73,11 @@
     },
     {
       "path": "_slf_server.cp311-win_amd64.pyd",
-      "sha256": "ca77fe7e08aa15e46299b7566576ebe52a908a86980a34ec15616af75bfebe6e"
+      "sha256": "b02bcc69e1444c56302ddfa49f31c055dbb37fe273754b181c9501a934e9bfed"
     },
     {
       "path": "_slf_thu_thap.cp311-win_amd64.pyd",
-      "sha256": "7eb91563860f9ff06a979bb28367d30a3c360669f5a087a55a69ad20e96d26e3"
+      "sha256": "786fd5ca0d658a23866f73137778536c8b09b56d2d64248774b971545306ba41"
     },
     {
       "path": "nguon/anh.py",
@@ -97,27 +105,27 @@
     },
     {
       "path": "nguon/_slf_anh.cp311-win_amd64.pyd",
-      "sha256": "cb468fc84cd90db7b6d18bfee5bd40ddd0876878809a05302b4b9a23a1426280"
+      "sha256": "cb46cd0383590e177c2f21113fe6a5d842479e6209ed5d45215cf2452d5078ed"
     },
     {
       "path": "nguon/_slf_chrome.cp311-win_amd64.pyd",
-      "sha256": "9859e0540a6ac07a4e6220eb36e1b63ffe9517141b4325362f3564decccdb80d"
+      "sha256": "38bb88f0cd7858638613ff3fb7726341e784826cc169ef507aefbe2bd612b460"
     },
     {
       "path": "nguon/_slf_facebook.cp311-win_amd64.pyd",
-      "sha256": "2bea47b17dc31229233b8b21b5d7724d92be823ad7791736802ed286208fc322"
+      "sha256": "12f262125381457e7c668341f8bd7a493db5d0343ab4a61ece7c3546cf9d5096"
     },
     {
       "path": "nguon/_slf_shopee.cp311-win_amd64.pyd",
-      "sha256": "815d9136620b2458d506dca7575f2e57f8880855befd4d0bdc383aa344140796"
+      "sha256": "d34febbadb06e7cf6b3d29bcdf3c32fd14a245d96e7cf1e7f88ecd3366c092d8"
     },
     {
       "path": "nguon/_slf_tiktok.cp311-win_amd64.pyd",
-      "sha256": "0f425f593663dd03d85d3c954fd4c415e9c2cfa912ca276f2098c374837f6ed7"
+      "sha256": "ecfad01fba76c6de730ef62047381c0f0aaf51cac5fe86d3c0e303d327056e60"
     },
     {
       "path": "nguon/_slf_video.cp311-win_amd64.pyd",
-      "sha256": "d3db8f4ede47baa2143925e27d667ace41ae15c4d4dd92684c3499f108381173"
+      "sha256": "8ad66dcc4e1c81c2c0db6fe3e2515b939b5858a8a5d9c7a012c54056f4bb31cd"
     },
     {
       "path": "nguon/__init__.py",
